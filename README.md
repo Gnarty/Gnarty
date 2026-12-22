@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Gnarty · Trever López — Backend &amp; Systems Developer (Costa Rica · UTC-6)" src="./assets/banner-dark.svg" width="100%" />
+  <img alt="Gnarty — Backend &amp; Systems Developer (Costa Rica · UTC-6)" src="./assets/banner-dark.svg" width="100%" />
 </picture>
 
 Backend & Systems Developer based in **Costa Rica (UTC-6)** — building reliable, production-hardened tools, backends, native desktop applications, and real-time systems.
