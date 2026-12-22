@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
-  <title id="title">Gnarty · Trever López — Backend &amp; Systems Developer</title>
-  <desc id="desc">Editorial technical banner for Gnarty (Trever López), Backend and Systems Developer based in Costa Rica (UTC-6), working with Rust, PostgreSQL, TypeScript, GPUI, Python CLI, and Luau/Roblox.</desc>
+  <title id="title">Gnarty — Backend &amp; Systems Developer</title>
+  <desc id="desc">Editorial technical banner for Gnarty, Backend and Systems Developer based in Costa Rica (UTC-6), working with Rust, PostgreSQL, TypeScript, GPUI, Python CLI, and Luau/Roblox.</desc>
   <defs>
     <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#CBD5E1" />
@@ -46,7 +46,7 @@
   <rect x="34" y="206" width="4" height="44" rx="2" fill="#0F766E" />
 
   <!-- Hero typography -->
-  <text x="56" y="132" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">Gnarty <tspan fill="#64748B" font-weight="400" font-size="34" letter-spacing="-0.3">· Trever López</tspan></text>
+  <text x="56" y="132" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8">Gnarty</text>
 
   <text x="56" y="166" fill="#B84F2A" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="0.1">Backend &amp; Systems Developer</text>
   <text x="56" y="192" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Building reliable, production-hardened tools and real-time systems.</text>
